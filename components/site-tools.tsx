@@ -42,13 +42,13 @@ export function AppInstallButton({ compact = false }: { compact?: boolean }) {
       return
     }
     setMessage(/iphone|ipad|ipod/i.test(navigator.userAgent)
-      ? 'Sur iPhone ou iPad : touchez Partager, puis « Sur l’écran d’accueil ».'
-      : 'Dans le menu de votre navigateur, choisissez « Installer RentFlow » ou « Ajouter à l’écran d’accueil ».')
+      ? 'Sur iPhone et iPad, l’installation est proposée par Safari via Partager → Sur l’écran d’accueil.'
+      : 'Ce navigateur ne propose pas encore l’installation directe. Ouvre RentFlow dans Chrome, puis réessaie.')
   }
 
   return <span className="site-tool-wrap">
     <button type="button" className={`install-button${compact ? ' install-button-compact' : ''}`} onClick={install}>
-      <Download size={15} aria-hidden="true" />{compact ? <span>{canInstall ? 'Installer' : 'Télécharger'}</span> : 'Télécharger l’application'}
+      <Download size={15} aria-hidden="true" />{compact ? <span>Installer</span> : 'Installer RentFlow'}
     </button>
     {message && <span role="status" className="site-tool-message">{message}</span>}
   </span>

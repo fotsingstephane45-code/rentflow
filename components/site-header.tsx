@@ -30,6 +30,7 @@ export function SiteHeader() {
         <Brand />
         <nav className={`main-nav ${open ? 'is-open' : ''}`} aria-label="Navigation principale">
           {links.map(link => <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</Link>)}
+          <Link className="mobile-nav-demo" href="/espace-proprietaire" onClick={() => setOpen(false)}>Explorer la démo <ArrowRight size={15} /></Link>
           <Link className="mobile-nav-cta" href="/inscription" onClick={() => setOpen(false)}>Créer un compte <ArrowRight size={15} /></Link>
         </nav>
         <div className="header-actions">

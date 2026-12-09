@@ -1240,4 +1240,16 @@ body { top: 0 !important; }
   .main-nav { top: 64px; }
   .hero-actions .install-button { font-size: 12px; }
   .footer-bottom { line-height: 1.5; }
+  .image-index { display: none; }
+}
+
+.mobile-nav-demo { display: none; }
+@media (max-width: 760px) {
+  .header-actions .install-button-compact,
+  .header-actions .header-cta { display: none; }
+  .mobile-nav-demo { min-height: 44px; margin-top: 10px; padding: 0 13px; border: 1px solid #cad5c9; display: flex; align-items: center; justify-content: space-between; color: var(--forest); font-size: 13px; font-weight: 700; }
+  .image-location { top: auto; bottom: 78px; left: 14px; }
+  .hero-image-wrap { height: auto; aspect-ratio: 1.38; }
+  .feature-page-photo, .how-photo { height: auto; aspect-ratio: 1.32; }
+  .story-image { min-height: 0; aspect-ratio: 1.32; }
 }
