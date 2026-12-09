@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowDown, ArrowRight, ArrowUpRight, BadgeCheck, Building2, CalendarDays, Check, CircleHelp, FileText, MessageCircle, ShieldCheck, Wallet } from 'lucide-react'
+import { ArrowDown, ArrowRight, ArrowUpRight, BadgeCheck, Building2, CalendarDays, Check, CircleHelp, FileText, MessageCircle, ShieldCheck, Sparkles, Wallet } from 'lucide-react'
 import { SiteFooter, SiteHeader } from '@/components/site-header'
 import { AppInstallButton } from '@/components/site-tools'
 
@@ -24,6 +24,7 @@ export function RentFlowSite() {
         </div>
         <div className="hero-image-wrap">
           <Image className="hero-image" src="/rentflow-property.png" alt="Immeuble résidentiel entouré de verdure à Yaoundé" fill priority sizes="(max-width: 900px) 100vw, 54vw" />
+          <div className="hero-float-note"><span><Sparkles size={17} /></span><div><b>Tout devient plus clair</b><small>Logements, loyers et quittances réunis</small></div></div>
           <div className="image-label"><span className="image-label-icon"><Building2 size={17} /></span><span><b>Chaque logement, à sa place</b><small>Une vue claire sur votre patrimoine</small></span><ArrowUpRight size={16} /></div>
           <div className="image-location"><span className="location-dot" /> Yaoundé · Douala</div>
           <div className="image-index">01 <span>/</span> 03</div>
