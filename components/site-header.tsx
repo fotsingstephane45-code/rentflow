@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, Building2, ChevronDown, Home, Menu, X } from 'lucide-react'
+import { AppInstallButton, LanguageSelector } from '@/components/site-tools'
 
 const links = [
   { href: '/fonctionnalites', label: 'Fonctionnalités' },
@@ -32,6 +33,8 @@ export function SiteHeader() {
           <Link className="mobile-nav-cta" href="/inscription" onClick={() => setOpen(false)}>Créer un compte <ArrowRight size={15} /></Link>
         </nav>
         <div className="header-actions">
+          <LanguageSelector />
+          <AppInstallButton compact />
           <Link className="login-link" href="/connexion">Se connecter</Link>
           <Link className="button button-primary header-cta" href="/espace-proprietaire">Explorer la démo <ArrowRight size={15} /></Link>
         </div>

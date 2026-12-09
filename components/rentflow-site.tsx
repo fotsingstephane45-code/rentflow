@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowDown, ArrowRight, ArrowUpRight, BadgeCheck, Building2, CalendarDays, Check, CircleHelp, FileText, MessageCircle, ShieldCheck, Wallet } from 'lucide-react'
 import { SiteFooter, SiteHeader } from '@/components/site-header'
+import { AppInstallButton } from '@/components/site-tools'
 
 const features = [
   { icon: <Building2 />, title: 'Vos biens, bien rangés', text: 'Retrouvez logements, locataires et échéances au même endroit.' },
@@ -18,7 +19,7 @@ export function RentFlowSite() {
           <span className="eyebrow"><span className="eyebrow-dot" /> L’OUTIL LOCATIF FAIT POUR VOUS</span>
           <h1>La location,<br />en <em>plus simple.</em></h1>
           <p className="hero-description">Suivez vos loyers, organisez vos logements et retrouvez chaque quittance sans courir après vos carnets ou vos messages.</p>
-          <div className="hero-actions"><Link className="button button-primary button-large" href="/espace-proprietaire">Explorer la démo <ArrowRight size={16} /></Link><Link className="text-link" href="/inscription"><span className="play-mark"><ArrowDown size={14} /></span> Créer un compte</Link><Link className="text-link" href="/simulation"><span className="play-mark"><ArrowRight size={14} /></span> Voir une simulation guidée</Link></div>
+          <div className="hero-actions"><Link className="button button-primary button-large" href="/espace-proprietaire">Explorer la démo <ArrowRight size={16} /></Link><AppInstallButton /><Link className="text-link" href="/inscription"><span className="play-mark"><ArrowDown size={14} /></span> Créer un compte</Link><Link className="text-link" href="/simulation"><span className="play-mark"><ArrowRight size={14} /></span> Voir une simulation guidée</Link></div>
           <div className="hero-assurance"><span className="assurance-icon"><ShieldCheck size={18} /></span><span><b>Vous gardez la main.</b><small>RentFlow ne reçoit jamais vos loyers.</small></span></div>
         </div>
         <div className="hero-image-wrap">

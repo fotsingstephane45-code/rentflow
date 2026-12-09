@@ -5,7 +5,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'RentFlow — Gestion des loyers',
-  description: 'Suivez vos loyers, logements, paiements à confirmer et quittances depuis une interface mobile pensée pour les propriétaires au Cameroun.',
+  description: 'Suivez vos loyers, logements, paiements à confirmer et quittances sur téléphone, tablette ou ordinateur.',
   generator: 'v0.app',
   icons: {
     icon: [
