@@ -6,23 +6,21 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'RentFlow — Gestion des loyers',
   description: 'Suivez vos loyers, logements, paiements à confirmer et quittances sur téléphone, tablette ou ordinateur.',
-  generator: 'v0.app',
+  generator: 'RentFlow',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
+        url: '/rentflow-icon-32.png',
+        sizes: '32x32',
+        type: 'image/png',
       },
       {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
+        url: '/rentflow-icon.svg',
         type: 'image/svg+xml',
+        sizes: 'any',
       },
     ],
-    apple: '/apple-icon.png',
+    apple: '/rentflow-apple-icon.png',
   },
 }
 
